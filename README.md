@@ -78,7 +78,7 @@ questions: {
 loveMessages: {
     extreme: "WOOOOW You love me that much?? 🥰🚀💝",  // Shows above 5000%
     high: "To infinity and beyond! 🚀💝",              // Shows above 1000%
-    normal: "And beyond! 🥰"                           // Shows above 100%
+    normal: "LOVE YOU IN EVERY UNIVERSE! 🥰"                           // Shows above 100%
 }
 
 // Final Celebration
